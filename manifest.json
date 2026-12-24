@@ -1,0 +1,22 @@
+{
+  "name": "Suma — Company Accounting Manager",
+  "short_name": "Suma",
+  "description": "Know your total — company income, expenses, budgets, approvals and team in one beautiful app.",
+  "start_url": ".",
+  "scope": ".",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#f7f8fb",
+  "theme_color": "#f7f8fb",
+  "lang": "en",
+  "categories": ["finance", "business", "productivity"],
+  "icons": [
+    { "src": "assets/img/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "assets/img/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "assets/img/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ],
+  "shortcuts": [
+    { "name": "New transaction", "url": "./?action=new-txn" },
+    { "name": "Dashboard", "url": "./" }
+  ]
+}
